@@ -111,3 +111,4 @@ temp/
 
 # the platform version file (auto-generated, not part of source)
 node_modules/
+api/_handler.mjs
